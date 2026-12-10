@@ -1,0 +1,74 @@
+interface bookinfo.services
+service selectBookTitle (
+    input {
+        record selectBookInput {
+            String Title;
+        };
+        String Title;
+    }
+    output {
+        record selectBookTitleOutput {
+            allowUnspecifiedFields: true;
+        } {
+            recordList results {
+                allowUnspecifiedFields: true;
+            } {
+                Integer BookID;
+                String Title;
+                String Author;
+                Integer PublishedYear;
+                Integer GenreID;
+            };
+        };
+    }
+)
+properties {
+    favorite: false;
+    deprecated: false;
+    visible: private;
+    reuse: private;
+    stateless: true;
+    cacheResults: false;
+    cacheExpire: 15;
+    prefetch: false;
+    prefetchActivation: 1;
+    pipelineDebug: None;
+    allowedHttpMethods: [TRACE, HEAD, DELETE, POST, GET, OPTIONS, PUT, PATCH];
+    maxRetryAttempts: 0;
+    retryInterval: 0;
+    enableAuditing: never;
+    logOn: Error only;
+    includePipeline: never;
+    circuitBreakerEnabled: false;
+    failureEvent: Exception only;
+    timeoutPeriod: 60;
+    cancelThreadOnTimeout: false;
+    failureThreshold: 5;
+    failurePeriod: 60;
+    circuitOpenAction: Throw exception;
+    circuitResetPeriod: 300;
+    concurrencyEnabled: false;
+    maxConcurrentRequests: 20;
+    validateInput: false;
+    validateOutput: false;
+}
+{
+    MAP {
+        copy `Title` -> `selectBookInput`/`Title`;
+    }
+    INVOKE pub.flow:tracePipeline {
+        validateInput: false
+        validateOutput: false
+    }
+    INVOKE bookinfo.adapters:selectBookTitle {
+        validateInput: false
+        validateOutput: false
+        input {
+            copy `selectBookInput` -> `selectBookTitleInput`;
+        }
+    }
+    INVOKE pub.flow:tracePipeline {
+        validateInput: false
+        validateOutput: false
+    }
+}

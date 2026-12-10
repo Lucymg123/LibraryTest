@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<IDataXMLCoder version="1.0">
+  <record javaclass="com.wm.util.Values">
+    <record name="insertBookInput" javaclass="com.wm.data.ISMemDataImpl">
+      <value name="Title">Test Book </value>
+      <value name="Author">Mock Tester</value>
+      <number name="PublishedYear" type="java.lang.Integer">2004</number>
+      <number name="GenreID" type="java.lang.Integer">6</number>
+    </record>
+    <null name="insertBookOutput"/>
+  </record>
+</IDataXMLCoder>

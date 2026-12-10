@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<IDataXMLCoder version="1.0">
+  <record javaclass="com.wm.util.Values">
+    <record name="deleteBookInput" javaclass="com.wm.data.ISMemDataImpl">
+      <number name="BookID_1" type="java.lang.Integer">1075</number>
+    </record>
+    <null name="deleteBookOutput"/>
+  </record>
+</IDataXMLCoder>

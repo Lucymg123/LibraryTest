@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<IDataXMLCoder version="1.0">
+  <record javaclass="com.wm.util.Values">
+    <record name="getAllBookOutput" javaclass="com.wm.data.ISMemDataImpl">
+      <array name="results" type="record" depth="1">
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1006</number>
+          <value name="Title">Test Book 1</value>
+          <value name="Author">Tester</value>
+          <number name="PublishedYear" type="java.lang.Integer">1966</number>
+          <number name="GenreID" type="java.lang.Integer">3</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1007</number>
+          <value name="Title">Test Book 2</value>
+          <value name="Author">Tester 2</value>
+          <number name="PublishedYear" type="java.lang.Integer">1983</number>
+          <number name="GenreID" type="java.lang.Integer">4</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1017</number>
+          <value name="Title">Even Better Book</value>
+          <value name="Author">Billy Bob</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1018</number>
+          <value name="Title">Great Book</value>
+          <value name="Author">Lucy Book</value>
+          <number name="PublishedYear" type="java.lang.Integer">2017</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1021</number>
+          <value name="Title">Great Book</value>
+          <value name="Author">Lucy Book</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1023</number>
+          <value name="Title">Even Better Book</value>
+          <value name="Author">Billy Bob</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1024</number>
+          <value name="Title">Test Book 3</value>
+          <value name="Author">Tester</value>
+          <number name="PublishedYear" type="java.lang.Integer">1970</number>
+          <number name="GenreID" type="java.lang.Integer">3</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1025</number>
+          <value name="Title">Great Book</value>
+          <value name="Author">Lucy Book</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1028</number>
+          <value name="Title">Great Book</value>
+          <value name="Author">Lucy Book</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1030</number>
+          <value name="Title">Even Better Book</value>
+          <value name="Author">Billy Bob</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1031</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <null name="PublishedYear"/>
+          <null name="GenreID"/>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1033</number>
+          <value name="Title">Really Good Book</value>
+          <value name="Author">Steve Stevenson</value>
+          <number name="PublishedYear" type="java.lang.Integer">2019</number>
+          <number name="GenreID" type="java.lang.Integer">4</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1034</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1035</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2021</number>
+          <number name="GenreID" type="java.lang.Integer">4</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1036</number>
+          <value name="Title">Really Good Book</value>
+          <value name="Author">Steve Stevenson</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1040</number>
+          <value name="Title">Newest Book</value>
+          <value name="Author">Lucy Author</value>
+          <number name="PublishedYear" type="java.lang.Integer">2026</number>
+          <number name="GenreID" type="java.lang.Integer">5</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1041</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1043</number>
+          <value name="Title">Really Good Book</value>
+          <value name="Author">Steve Stevenson</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1044</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1045</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1046</number>
+          <value name="Title">Really Good Book</value>
+          <value name="Author">Steve Stevenson</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1047</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1048</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1049</number>
+          <value name="Title">Really Good Book</value>
+          <value name="Author">Steve Stevenson</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1066</number>
+          <value name="Title">Fun Book</value>
+          <value name="Author">Great Author</value>
+          <number name="PublishedYear" type="java.lang.Integer">1967</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1067</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2016</number>
+          <number name="GenreID" type="java.lang.Integer">5</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1068</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <null name="PublishedYear"/>
+          <null name="GenreID"/>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1069</number>
+          <value name="Title">Really Good Book</value>
+          <value name="Author">Steve Stevenson</value>
+          <null name="PublishedYear"/>
+          <null name="GenreID"/>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1070</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1071</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1072</number>
+          <value name="Title">Really Good Book</value>
+          <value name="Author">Steve Stevenson</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1073</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1083</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1084</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1086</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1087</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1088</number>
+          <value name="Title">Really Good Book</value>
+          <value name="Author">Steve Stevenson</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1101</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1102</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1103</number>
+          <value name="Title">Really Good Book</value>
+          <value name="Author">Steve Stevenson</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1104</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1105</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1106</number>
+          <value name="Title">Really Good Book</value>
+          <value name="Author">Steve Stevenson</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1107</number>
+          <value name="Title">Lucy's Book</value>
+          <value name="Author">Lucy</value>
+          <number name="PublishedYear" type="java.lang.Integer">2024</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1108</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1109</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1110</number>
+          <value name="Title">Really Good Book</value>
+          <value name="Author">Steve Stevenson</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1111</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1112</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1113</number>
+          <value name="Title">Really Good Book</value>
+          <value name="Author">Steve Stevenson</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2050</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2051</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2052</number>
+          <value name="Title">Really Good Book</value>
+          <value name="Author">Steve Stevenson</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2053</number>
+          <value name="Title">Book Name</value>
+          <value name="Author">Book Writer</value>
+          <number name="PublishedYear" type="java.lang.Integer">2026</number>
+          <number name="GenreID" type="java.lang.Integer">5</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2055</number>
+          <value name="Title">Newest Book</value>
+          <value name="Author">New Author</value>
+          <number name="PublishedYear" type="java.lang.Integer">2027</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2056</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2057</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2058</number>
+          <value name="Title">Really Good Book</value>
+          <value name="Author">Steve Stevenson</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2063</number>
+          <value name="Title">Great Book</value>
+          <value name="Author">%/ffValues/recordWithNoID/Field2%</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2064</number>
+          <value name="Title">Even Better Book</value>
+          <value name="Author">%/ffValues/recordWithNoID/Field2%</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2065</number>
+          <value name="Title">Great Book</value>
+          <value name="Author">%/ffValues/recordWithNoID/Field2%</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2066</number>
+          <value name="Title">Even Better Book</value>
+          <value name="Author">%/ffValues/recordWithNoID/Field2%</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2067</number>
+          <value name="Title">Great Book</value>
+          <value name="Author">%/ffValues/recordWithNoID/Field2%</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2068</number>
+          <value name="Title">Even Better Book</value>
+          <value name="Author">%/ffValues/recordWithNoID/Field2%</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2069</number>
+          <value name="Title">Great Book</value>
+          <value name="Author">%/ffValues/recordWithNoID/Field2%</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2070</number>
+          <value name="Title">Even Better Book</value>
+          <value name="Author">%/ffValues/recordWithNoID/Field2%</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2071</number>
+          <value name="Title">Great Book</value>
+          <value name="Author">%/ffValues/recordWithNoID/Field2%</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2072</number>
+          <value name="Title">Even Better Book</value>
+          <value name="Author">%/ffValues/recordWithNoID/Field2%</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2073</number>
+          <value name="Title">Great Book</value>
+          <value name="Author">Lucy Book</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2074</number>
+          <value name="Title">Even Better Book</value>
+          <value name="Author">Billy Bob</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2075</number>
+          <value name="Title">Great Book</value>
+          <value name="Author">Lucy Book</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2076</number>
+          <value name="Title">Even Better Book</value>
+          <value name="Author">Billy Bob</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2077</number>
+          <value name="Title">Great Book</value>
+          <value name="Author">Lucy Book</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2078</number>
+          <value name="Title">Even Better Book</value>
+          <value name="Author">Billy Bob</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2079</number>
+          <value name="Title">Great Book</value>
+          <value name="Author">Lucy Book</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2080</number>
+          <value name="Title">Even Better Book</value>
+          <value name="Author">Billy Bob</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2081</number>
+          <value name="Title">Great Book</value>
+          <value name="Author">Lucy Book</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2082</number>
+          <value name="Title">Even Better Book</value>
+          <value name="Author">Billy Bob</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2083</number>
+          <value name="Title">Great Book</value>
+          <value name="Author">Lucy Book</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2084</number>
+          <value name="Title">Even Better Book</value>
+          <value name="Author">Billy Bob</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2085</number>
+          <value name="Title">Great Book</value>
+          <value name="Author">Lucy Book</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2086</number>
+          <value name="Title">Even Better Book</value>
+          <value name="Author">Billy Bob</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2087</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2088</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2089</number>
+          <value name="Title">Really Good Book</value>
+          <value name="Author">Steve Stevenson</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2090</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2091</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2092</number>
+          <value name="Title">Really Good Book</value>
+          <value name="Author">Steve Stevenson</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2093</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2094</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2095</number>
+          <value name="Title">Really Good Book</value>
+          <value name="Author">Steve Stevenson</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2096</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2097</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2098</number>
+          <value name="Title">Really Good Book</value>
+          <value name="Author">Steve Stevenson</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2099</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2100</number>
+          <value name="Title">Great Book</value>
+          <value name="Author">Lucy Book</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2101</number>
+          <value name="Title">Even Better Book</value>
+          <value name="Author">Billy Bob</value>
+          <number name="PublishedYear" type="java.lang.Integer">2018</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2102</number>
+          <value name="Title">Test Book </value>
+          <value name="Author">Mock Tester</value>
+          <number name="PublishedYear" type="java.lang.Integer">2004</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2103</number>
+          <value name="Title">Ultimate Book</value>
+          <value name="Author">Great Guy</value>
+          <number name="PublishedYear" type="java.lang.Integer">2019</number>
+          <number name="GenreID" type="java.lang.Integer">2</number>
+        </record>
+      </array>
+    </record>
+  </record>
+</IDataXMLCoder>

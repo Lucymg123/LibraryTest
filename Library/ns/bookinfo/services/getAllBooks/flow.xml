@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<FLOW VERSION="3.2" CLEANUP="true">
+
+  <!-- nodes -->
+
+<INVOKE SERVICE="bookinfo.adapters:getAllBook" VALIDATE-IN="$none" VALIDATE-OUT="$none">
+</INVOKE>
+</FLOW>

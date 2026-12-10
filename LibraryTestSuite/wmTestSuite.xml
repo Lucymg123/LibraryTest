@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<webMethodsTestSuite description="" name="LibraryTesting">
+    <webMethodsTestCase name="deleteBooks">
+        <mock folder="bookinfo.adapters" name="deleteBook">
+            <pipeline filename="MockTests/MockDataDelete"/>
+        </mock>
+        <service folder="bookinfo.services" name="deleteBook">
+            <input>
+                <file filename="deleteBook1074"/>
+            </input>
+            <expected>
+                <file/>
+            </expected>
+        </service>
+    </webMethodsTestCase>
+    <webMethodsTestCase name="selectBook">
+        <mock folder="bookinfo.adapters" name="selectBook">
+            <pipeline filename="MockTests/MockDataSelectID"/>
+        </mock>
+        <service folder="bookinfo.services" name="selectBookInfo">
+            <input>
+                <file filename="SelectBookInput"/>
+            </input>
+            <expected>
+                <file filename="SelectBookOutput"/>
+            </expected>
+        </service>
+    </webMethodsTestCase>
+    <webMethodsTestCase name="selectTitle">
+        <mock folder="bookinfo.adapters" name="selectBookTitle">
+            <pipeline filename="MockTests/MockDataSelectTitle"/>
+        </mock>
+        <service folder="bookinfo.services" name="selectBookTitle">
+            <input>
+                <file filename="selectTitleInput"/>
+            </input>
+            <expected>
+                <file filename="selectTitleBestBook"/>
+            </expected>
+        </service>
+    </webMethodsTestCase>
+    <webMethodsTestCase name="processNewBook">
+        <mock folder="bookinfo.adapters" name="insertBook">
+            <pipeline filename="MockTests/MockDataInsert"/>
+        </mock>
+        <service folder="bookinfo.services" name="processNewBook">
+            <input>
+                <file filename="NewBookInput"/>
+            </input>
+            <expected>
+                <file filename="NewBookOutput"/>
+            </expected>
+        </service>
+    </webMethodsTestCase>
+    <webMethodsTestCase name="updateBookInfo">
+        <mock folder="bookinfo.adapters" name="updateBookInfo">
+            <pipeline filename="MockTests/MockDataUpdate"/>
+        </mock>
+        <service folder="bookinfo.services" name="updateBookInfo">
+            <input>
+                <file/>
+            </input>
+            <expected>
+                <file/>
+            </expected>
+        </service>
+    </webMethodsTestCase>
+    <webMethodsTestCase name="addOneBook">
+        <mock folder="bookinfo.adapters" name="addOneBook">
+            <pipeline filename="MockTests/MockDataAddOne"/>
+        </mock>
+        <service folder="bookinfo.services" name="addOneBook">
+            <input>
+                <file filename="MockTests/AddOneInput"/>
+            </input>
+            <expected>
+                <file filename="MockTests/MockDataAddOne"/>
+            </expected>
+        </service>
+    </webMethodsTestCase>
+    <webMethodsTestCase name="getAllBooks">
+        <mock folder="bookinfo.adapters" name="getAllBooks">
+            <pipeline filename="MockTests/MockDataGetallBooks.xml"/>
+        </mock>
+        <service folder="bookinfo.services" name="getAllBooks">
+            <input>
+                <file/>
+            </input>
+            <expected>
+                <file filename="MockTests/getAllBooksOutput"/>
+            </expected>
+        </service>
+    </webMethodsTestCase>
+    <webMethodsTestCase name="getGenres">
+        <mock folder="bookinfo.adapters" name="getGenres">
+            <pipeline filename="MockTests/MockDataGetGenres"/>
+        </mock>
+        <service folder="bookinfo.adapters" name="getGenres">
+            <input>
+                <file/>
+            </input>
+            <expected>
+                <file filename="GetGenreOutput"/>
+            </expected>
+        </service>
+    </webMethodsTestCase>
+    <webMethodsTestCase name="duplicateCheck">
+        <mock folder="bookinfo.adapters" name="duplicateCheck">
+            <pipeline filename="MockTests/MockDataDuplicateCheck"/>
+        </mock>
+        <service folder="bookinfo.services.errorHandling" name="duplicateCheck">
+            <input>
+                <file filename="DuplicateCheckInput"/>
+            </input>
+            <expected>
+                <file filename="DuplicateCheckOutput"/>
+            </expected>
+        </service>
+    </webMethodsTestCase>
+</webMethodsTestSuite>

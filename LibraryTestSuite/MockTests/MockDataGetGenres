@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<IDataXMLCoder version="1.0">
+  <record javaclass="com.wm.util.Values">
+    <record name="getGenresOutput" javaclass="com.wm.data.ISMemDataImpl">
+      <array name="results" type="record" depth="1">
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="GenreID" type="java.lang.Integer">6</number>
+          <value name="Genre">Classics</value>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="GenreID" type="java.lang.Integer">5</number>
+          <value name="Genre">Fantasy</value>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="GenreID" type="java.lang.Integer">2</number>
+          <value name="Genre">Horror</value>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="GenreID" type="java.lang.Integer">4</number>
+          <value name="Genre">Kids</value>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="GenreID" type="java.lang.Integer">1</number>
+          <value name="Genre">Romance</value>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="GenreID" type="java.lang.Integer">3</number>
+          <value name="Genre">Scifi</value>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="GenreID" type="java.lang.Integer">7</number>
+          <value name="Genre">Self-Help</value>
+        </record>
+      </array>
+    </record>
+  </record>
+</IDataXMLCoder>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="node_type">webMethods/trigger</value>
+  <value name="node_subtype">unknown</value>
+  <value name="node_nsName">bookinfo.triggers:new_jms_trigger</value>
+  <value name="node_pkg">Library</value>
+  <value name="node_comment"></value>
+  <value name="is_public">false</value>
+  <value name="displayName"></value>
+  <value name="favorite"></value>
+  <value name="tags"></value>
+  <value name="since"></value>
+  <value name="deprecated"></value>
+  <value name="is_visible"></value>
+  <value name="trigger_type">jms-trigger</value>
+  <record name="trigger" javaclass="com.wm.util.Values">
+    <value name="concurrent">true</value>
+    <value name="auditOption">0</value>
+    <record name="auditSettings" javaclass="com.wm.util.Values">
+      <value name="document_data">0</value>
+      <value name="startExecution">false</value>
+      <value name="stopExecution">false</value>
+      <value name="onError">true</value>
+    </record>
+    <record name="redeliveryOptions" javaclass="com.wm.util.Values">
+      <value name="max">0</value>
+      <value name="delayInterval">10000</value>
+      <value name="onRedeliveryFailure">0</value>
+    </record>
+    <value name="maxConcurrentThreads">1</value>
+    <value name="inDoubtDetection">false</value>
+    <value name="resolveWithHistory">false</value>
+    <value name="resolutionHistoryTTL">7200000</value>
+    <value name="uniqueId">kyIaZFu7yPOojFhi1m3wAfAEeE9eA0meFji4FDvsfNw=</value>
+    <value name="executeUser">Administrator</value>
+    <value name="aliasName"></value>
+    <number name="jmsTriggerType" type="Integer">0</number>
+    <Boolean name="enabled">false</Boolean>
+    <value name="prefetchSize">10</value>
+    <value name="connectionCount">1</value>
+    <value name="inactiveWaitTime">1500</value>
+    <value name="batchSize">1</value>
+    <value name="acknowledgeMode">2</value>
+    <value name="includeOriginalMessage">false</value>
+    <value name="joinType">3</value>
+    <value name="joinTimeout">86400000</value>
+    <value name="serialSuspendOnError">false</value>
+    <array name="routingRules" type="record" depth="1">
+      <record javaclass="com.wm.util.Values">
+        <value name="ruleName">Rule1</value>
+        <value name="serviceName">bookinfo.services.publishServices:handleDuplicateBookEvent</value>
+        <value name="filter"></value>
+      </record>
+    </array>
+    <array name="destinations" type="record" depth="1">
+      <record javaclass="com.wm.util.Values">
+        <value name="destination"></value>
+        <null name="messageSelector"/>
+        <number name="destinationType" type="Integer">1</number>
+        <null name="durableSubscriberName"/>
+        <Boolean name="durableSubscriberNoLocal">false</Boolean>
+      </record>
+    </array>
+  </record>
+</Values>

@@ -1,0 +1,87 @@
+interface bookinfo.services
+service selectBookInfo (
+    input {
+        String BookID_1;
+        record selectBookInput {
+            Object BookID_1;
+        };
+    }
+    output {
+        record selectBookOutput {
+            allowUnspecifiedFields: true;
+        } {
+            recordList results {
+                allowUnspecifiedFields: true;
+            } {
+                Integer BookID;
+                String Title;
+                String Author;
+                Integer PublishedYear;
+                Integer GenreID;
+            };
+        };
+    }
+)
+properties {
+    favorite: false;
+    deprecated: false;
+    visible: private;
+    reuse: private;
+    stateless: true;
+    cacheResults: false;
+    cacheExpire: 15;
+    prefetch: false;
+    prefetchActivation: 1;
+    pipelineDebug: None;
+    allowedHttpMethods: [TRACE, HEAD, DELETE, POST, GET, OPTIONS, PUT, PATCH];
+    maxRetryAttempts: 0;
+    retryInterval: 0;
+    enableAuditing: never;
+    logOn: Error only;
+    includePipeline: never;
+    circuitBreakerEnabled: false;
+    failureEvent: Exception only;
+    timeoutPeriod: 60;
+    cancelThreadOnTimeout: false;
+    failureThreshold: 5;
+    failurePeriod: 60;
+    circuitOpenAction: Throw exception;
+    circuitResetPeriod: 300;
+    concurrencyEnabled: false;
+    maxConcurrentRequests: 20;
+    validateInput: false;
+    validateOutput: false;
+}
+{
+    MAP {
+    }
+    INVOKE pub.flow:tracePipeline {
+        validateInput: false
+        validateOutput: false
+    }
+    INVOKE pub.math:toNumber {
+        validateInput: false
+        validateOutput: false
+        input {
+            set `convertAs` = "java.lang.Integer";
+            copy `BookID_1` -> `num`;
+        }
+        output {
+            mapTarget {
+                record selectBookInput {
+                    Object BookID_1;
+                };
+            }
+            drop `convertAs`;
+            copy `num` -> `selectBookInput`/`BookID_1`;
+        }
+    }
+    INVOKE bookinfo.adapters:selectBook {
+        validateInput: false
+        validateOutput: false
+    }
+    INVOKE pub.flow:tracePipeline {
+        validateInput: false
+        validateOutput: false
+    }
+}
