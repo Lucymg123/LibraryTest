@@ -4,7 +4,7 @@
 		deploymentSetName="Set" serverAliasName="LibraryRepository"
 		targetServerName="DeployTarget" targetServerType="IS">
 		<Property propertyName="activatePkgOnInstall" propertyValue="true" />
-		<Property propertyName="archivePkgOnInstall" propertyValue="false" />
+		<Property propertyName="archivePkgOnInstall" propertyValue="true" />
 		<Property propertyName="compilePackage" propertyValue="true" />
 		<Property propertyName="fragPackage" propertyValue="true" />
 		<Property propertyName="clearACLs" propertyValue="false" />
