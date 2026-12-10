@@ -1,0 +1,79 @@
+interface bookinfo.services
+service deleteBook (
+    input {
+        record deleteBookInput {
+            Object BookID_1;
+        };
+        String BookID_1;
+    }
+    output {
+        record deleteBookOutput {
+            allowUnspecifiedFields: true;
+        };
+    }
+)
+properties {
+    favorite: false;
+    deprecated: false;
+    visible: private;
+    reuse: private;
+    stateless: true;
+    cacheResults: false;
+    cacheExpire: 15;
+    prefetch: false;
+    prefetchActivation: 1;
+    pipelineDebug: None;
+    allowedHttpMethods: [TRACE, HEAD, DELETE, POST, GET, OPTIONS, PUT, PATCH];
+    maxRetryAttempts: 0;
+    retryInterval: 0;
+    enableAuditing: never;
+    logOn: Error only;
+    includePipeline: never;
+    circuitBreakerEnabled: false;
+    failureEvent: Exception only;
+    timeoutPeriod: 60;
+    cancelThreadOnTimeout: false;
+    failureThreshold: 5;
+    failurePeriod: 60;
+    circuitOpenAction: Throw exception;
+    circuitResetPeriod: 300;
+    concurrencyEnabled: false;
+    maxConcurrentRequests: 20;
+    validateInput: false;
+    validateOutput: false;
+}
+{
+    MAP {
+    }
+    INVOKE pub.math:toNumber {
+        validateInput: false
+        validateOutput: false
+        input {
+            set `convertAs` = "java.lang.Integer";
+            copy `BookID_1` -> `num`;
+        }
+        output {
+            mapTarget {
+                record deleteBookInput {
+                    Object BookID_1;
+                };
+            }
+            drop `BookID_1`;
+            drop `num`;
+            drop `convertAs`;
+            copy `num` -> `deleteBookInput`/`BookID_1`;
+        }
+    }
+    INVOKE pub.flow:tracePipeline {
+        validateInput: false
+        validateOutput: false
+    }
+    INVOKE bookinfo.adapters:deleteBook {
+        validateInput: false
+        validateOutput: false
+    }
+    INVOKE pub.flow:tracePipeline {
+        validateInput: false
+        validateOutput: false
+    }
+}

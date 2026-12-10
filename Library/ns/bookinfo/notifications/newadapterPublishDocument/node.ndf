@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <record name="record" javaclass="com.wm.util.Values">
+    <value name="node_type">record</value>
+    <value name="node_subtype">unknown</value>
+    <value name="node_nsName">bookinfo.notifications:newadapterPublishDocument</value>
+    <value name="node_pkg">Library</value>
+    <record name="node_hints" javaclass="com.wm.util.Values">
+      <value name="NotificationDocument"></value>
+      <null name="CURRENT_NODE"/>
+    </record>
+    <value name="is_public">false</value>
+    <value name="field_name">newadapterPublishDocument</value>
+    <value name="field_type">record</value>
+    <value name="field_dim">0</value>
+    <value name="nillable">true</value>
+    <value name="form_qualified">false</value>
+    <value name="is_global">false</value>
+    <number name="nanostamp" type="Long">922682814870377</number>
+    <array name="rec_fields" type="record" depth="1">
+      <record javaclass="com.wm.util.Values">
+        <value name="node_type">record</value>
+        <value name="node_subtype">unknown</value>
+        <value name="is_public">false</value>
+        <value name="field_name">_env</value>
+        <value name="field_type">recref</value>
+        <value name="field_dim">0</value>
+        <value name="field_opt">true</value>
+        <value name="nillable">true</value>
+        <value name="form_qualified">false</value>
+        <value name="is_global">false</value>
+        <number name="protobufKey" type="Integer">536870910</number>
+        <value name="rec_closed">false</value>
+        <value name="modifiable">true</value>
+        <value name="rec_ref">pub.publish:envelope</value>
+      </record>
+    </array>
+    <value name="rec_closed">false</value>
+    <record name="eventDescription" javaclass="com.wm.util.Values">
+      <value name="brokerEventTypeName">wm::is::bookinfo::notifications::newadapterPublishDocument</value>
+      <value name="timeToLive">0</value>
+      <value name="storageType">guaranteed</value>
+      <value name="clientValidation">true</value>
+      <Boolean name="enableProtoBuf">true</Boolean>
+      <byte name="protoBufDescriptor">
+CukKCglwZHQucHJvdG8iYAowYm9va2luZm9fbm90aWZpY2F0aW9uc19uZXdhZGFwdGVyUHVibGlzaERvY3VtZW50EiwKBF9lbnYY/v///wEgASgLMhUucHViX3B1Ymxpc2hfZW52ZWxvcGVSA0VudiKFCQoUcHViX3B1Ymxpc2hfZW52ZWxvcGUSHgoKYWN0aXZhdGlvbhgBIAEoCVIKYWN0aXZhdGlvbhIgCgthcHBMYXN0U2VxbhgCIAEoBVILYXBwTGFzdFNlcW4SIAoLYXBwUGFzc3dvcmQYAyABKAlSC2FwcFBhc3N3b3JkEhgKB2FwcFNlcW4YBCABKAVSB2FwcFNlcW4SIAoLYXBwVXNlck5hbWUYBSABKAlSC2FwcFVzZXJOYW1lEhoKCHByaW9yaXR5GAYgASgFUghwcmlvcml0eRIoCg9idXNpbmVzc0NvbnRleHQYByABKAlSD2J1c2luZXNzQ29udGV4dBIiCgxjb250cm9sTGFiZWwYCCADKAVSDGNvbnRyb2xMYWJlbBIaCghlcnJvcnNUbxgJIAEoCVIIZXJyb3JzVG8SKAoPZXJyb3JSZXF1ZXN0c1RvGAogASgJUg9lcnJvclJlcXVlc3RzVG8SFgoGbG9jYWxlGAsgASgJUgZsb2NhbGUSHgoKbWF4UmVzdWx0cxgMIAEoBVIKbWF4UmVzdWx0cxIYCgdyZXBseVRvGA0gASgJUgdyZXBseVRvEhoKCHJ1bkxldmVsGA4gASgFUghydW5MZXZlbBIcCglzaWduYXR1cmUYDyABKAxSCXNpZ25hdHVyZRIkCg1zaWduYXR1cmVUeXBlGBAgASgJUg1zaWduYXR1cmVUeXBlEiAKC3N0YXJ0UmVzdWx0GBEgASgFUgtzdGFydFJlc3VsdBIQCgN0YWcYEiABKAVSA3RhZxIYCgd0cmFja0lkGBMgASgJUgd0cmFja0lkEiQKDXRyYW5zYWN0aW9uSWQYFCABKAlSDXRyYW5zYWN0aW9uSWQSJgoOdHJhbnNmb3JtU3RhdGUYFSABKAlSDnRyYW5zZm9ybVN0YXRlEhAKA2FnZRgWIAEoBVIDYWdlEjAKE2Nvbm5lY3Rpb25JbnRlZ3JpdHkYFyABKAlSE2Nvbm5lY3Rpb25JbnRlZ3JpdHkSFgoGZGVzdElkGBggASgJUgZkZXN0SWQSIAoLZW5xdWV1ZVRpbWUYGSABKANSC2VucXVldWVUaW1lEhwKCWxvZ0Jyb2tlchgaIAEoCVIJbG9nQnJva2VyEhgKB2xvZ0hvc3QYGyABKAlSB2xvZ0hvc3QSMgoUcHViRGlzdGluZ3Vpc2hlZE5hbWUYHCABKAlSFHB1YkRpc3Rpbmd1aXNoZWROYW1lEhQKBXB1YklkGB0gASgJUgVwdWJJZBIeCgpwdWJOZXRBZGRyGB4gASgMUgpwdWJOZXRBZGRyEhgKB3B1YlNlcW4YHyABKANSB3B1YlNlcW4SGgoIcHViTGFiZWwYICADKAVSCHB1YkxhYmVsEhoKCHJlY3ZUaW1lGCEgASgDUghyZWN2VGltZRIxCgVyb3V0ZRgiIAMoCzIbLnB1Yl9wdWJsaXNoX2VudmVsb3BlX3JvdXRlUgVyb3V0ZRISCgR1dWlkGCMgASgJUgR1dWlkEhYKBnN0YXR1cxgkIAEoCVIGc3RhdHVzInIKGnB1Yl9wdWJsaXNoX2VudmVsb3BlX3JvdXRlEhYKBmJyb2tlchgBIAEoCVIGYnJva2VyEhoKCHJlY3ZUaW1lGAIgASgDUghyZWN2VGltZRIgCgtlbnF1ZXVlVGltZRgDIAEoA1ILZW5xdWV1ZVRpbWU=      </byte>
+    </record>
+    <value name="modifiable">true</value>
+    <Boolean name="enableProtoBuf">true</Boolean>
+    <byte name="protoBufDescriptor">
+CukKCglwZHQucHJvdG8iYAowYm9va2luZm9fbm90aWZpY2F0aW9uc19uZXdhZGFwdGVyUHVibGlzaERvY3VtZW50EiwKBF9lbnYY/v///wEgASgLMhUucHViX3B1Ymxpc2hfZW52ZWxvcGVSA0VudiKFCQoUcHViX3B1Ymxpc2hfZW52ZWxvcGUSHgoKYWN0aXZhdGlvbhgBIAEoCVIKYWN0aXZhdGlvbhIgCgthcHBMYXN0U2VxbhgCIAEoBVILYXBwTGFzdFNlcW4SIAoLYXBwUGFzc3dvcmQYAyABKAlSC2FwcFBhc3N3b3JkEhgKB2FwcFNlcW4YBCABKAVSB2FwcFNlcW4SIAoLYXBwVXNlck5hbWUYBSABKAlSC2FwcFVzZXJOYW1lEhoKCHByaW9yaXR5GAYgASgFUghwcmlvcml0eRIoCg9idXNpbmVzc0NvbnRleHQYByABKAlSD2J1c2luZXNzQ29udGV4dBIiCgxjb250cm9sTGFiZWwYCCADKAVSDGNvbnRyb2xMYWJlbBIaCghlcnJvcnNUbxgJIAEoCVIIZXJyb3JzVG8SKAoPZXJyb3JSZXF1ZXN0c1RvGAogASgJUg9lcnJvclJlcXVlc3RzVG8SFgoGbG9jYWxlGAsgASgJUgZsb2NhbGUSHgoKbWF4UmVzdWx0cxgMIAEoBVIKbWF4UmVzdWx0cxIYCgdyZXBseVRvGA0gASgJUgdyZXBseVRvEhoKCHJ1bkxldmVsGA4gASgFUghydW5MZXZlbBIcCglzaWduYXR1cmUYDyABKAxSCXNpZ25hdHVyZRIkCg1zaWduYXR1cmVUeXBlGBAgASgJUg1zaWduYXR1cmVUeXBlEiAKC3N0YXJ0UmVzdWx0GBEgASgFUgtzdGFydFJlc3VsdBIQCgN0YWcYEiABKAVSA3RhZxIYCgd0cmFja0lkGBMgASgJUgd0cmFja0lkEiQKDXRyYW5zYWN0aW9uSWQYFCABKAlSDXRyYW5zYWN0aW9uSWQSJgoOdHJhbnNmb3JtU3RhdGUYFSABKAlSDnRyYW5zZm9ybVN0YXRlEhAKA2FnZRgWIAEoBVIDYWdlEjAKE2Nvbm5lY3Rpb25JbnRlZ3JpdHkYFyABKAlSE2Nvbm5lY3Rpb25JbnRlZ3JpdHkSFgoGZGVzdElkGBggASgJUgZkZXN0SWQSIAoLZW5xdWV1ZVRpbWUYGSABKANSC2VucXVldWVUaW1lEhwKCWxvZ0Jyb2tlchgaIAEoCVIJbG9nQnJva2VyEhgKB2xvZ0hvc3QYGyABKAlSB2xvZ0hvc3QSMgoUcHViRGlzdGluZ3Vpc2hlZE5hbWUYHCABKAlSFHB1YkRpc3Rpbmd1aXNoZWROYW1lEhQKBXB1YklkGB0gASgJUgVwdWJJZBIeCgpwdWJOZXRBZGRyGB4gASgMUgpwdWJOZXRBZGRyEhgKB3B1YlNlcW4YHyABKANSB3B1YlNlcW4SGgoIcHViTGFiZWwYICADKAVSCHB1YkxhYmVsEhoKCHJlY3ZUaW1lGCEgASgDUghyZWN2VGltZRIxCgVyb3V0ZRgiIAMoCzIbLnB1Yl9wdWJsaXNoX2VudmVsb3BlX3JvdXRlUgVyb3V0ZRISCgR1dWlkGCMgASgJUgR1dWlkEhYKBnN0YXR1cxgkIAEoCVIGc3RhdHVzInIKGnB1Yl9wdWJsaXNoX2VudmVsb3BlX3JvdXRlEhYKBmJyb2tlchgBIAEoCVIGYnJva2VyEhoKCHJlY3ZUaW1lGAIgASgDUghyZWN2VGltZRIgCgtlbnF1ZXVlVGltZRgDIAEoA1ILZW5xdWV1ZVRpbWU=    </byte>
+  </record>
+</Values>

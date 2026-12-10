@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <record name="record" javaclass="com.wm.util.Values">
+    <value name="node_type">record</value>
+    <value name="node_subtype">unknown</value>
+    <value name="node_nsName">bookinfo.notifications:insertNotificationPublishDocument</value>
+    <value name="node_pkg">Library</value>
+    <record name="node_hints" javaclass="com.wm.util.Values">
+      <value name="NotificationDocument"></value>
+      <null name="CURRENT_NODE"/>
+    </record>
+    <value name="is_public">false</value>
+    <value name="field_name">insertNotificationPublishDocument</value>
+    <value name="field_type">record</value>
+    <value name="field_dim">0</value>
+    <value name="nillable">true</value>
+    <value name="form_qualified">false</value>
+    <value name="is_global">false</value>
+    <number name="nanostamp" type="Long">190002628669245</number>
+    <array name="rec_fields" type="record" depth="1">
+      <record javaclass="com.wm.util.Values">
+        <value name="node_type">unknown</value>
+        <value name="node_subtype">unknown</value>
+        <value name="is_public">false</value>
+        <value name="field_name">BookID</value>
+        <value name="field_type">object</value>
+        <value name="field_dim">0</value>
+        <value name="wrapper_type">java.lang.Integer</value>
+        <value name="nillable">true</value>
+        <value name="form_qualified">false</value>
+        <value name="is_global">false</value>
+        <number name="protobufKey" type="Integer">1</number>
+      </record>
+      <record javaclass="com.wm.util.Values">
+        <value name="node_type">unknown</value>
+        <value name="node_subtype">unknown</value>
+        <value name="is_public">false</value>
+        <value name="field_name">Title</value>
+        <value name="field_type">string</value>
+        <value name="field_dim">0</value>
+        <value name="nillable">true</value>
+        <value name="form_qualified">false</value>
+        <value name="is_global">false</value>
+        <number name="protobufKey" type="Integer">2</number>
+      </record>
+      <record javaclass="com.wm.util.Values">
+        <value name="node_type">unknown</value>
+        <value name="node_subtype">unknown</value>
+        <value name="is_public">false</value>
+        <value name="field_name">Author</value>
+        <value name="field_type">string</value>
+        <value name="field_dim">0</value>
+        <value name="nillable">true</value>
+        <value name="form_qualified">false</value>
+        <value name="is_global">false</value>
+        <number name="protobufKey" type="Integer">3</number>
+      </record>
+      <record javaclass="com.wm.util.Values">
+        <value name="node_type">unknown</value>
+        <value name="node_subtype">unknown</value>
+        <value name="is_public">false</value>
+        <value name="field_name">PublishedYear</value>
+        <value name="field_type">object</value>
+        <value name="field_dim">0</value>
+        <value name="wrapper_type">java.lang.Integer</value>
+        <value name="nillable">true</value>
+        <value name="form_qualified">false</value>
+        <value name="is_global">false</value>
+        <number name="protobufKey" type="Integer">4</number>
+      </record>
+      <record javaclass="com.wm.util.Values">
+        <value name="node_type">unknown</value>
+        <value name="node_subtype">unknown</value>
+        <value name="is_public">false</value>
+        <value name="field_name">GenreID</value>
+        <value name="field_type">object</value>
+        <value name="field_dim">0</value>
+        <value name="wrapper_type">java.lang.Integer</value>
+        <value name="nillable">true</value>
+        <value name="form_qualified">false</value>
+        <value name="is_global">false</value>
+        <number name="protobufKey" type="Integer">5</number>
+      </record>
+      <record javaclass="com.wm.util.Values">
+        <value name="node_type">record</value>
+        <value name="node_subtype">unknown</value>
+        <value name="is_public">false</value>
+        <value name="field_name">_env</value>
+        <value name="field_type">recref</value>
+        <value name="field_dim">0</value>
+        <value name="field_opt">true</value>
+        <value name="nillable">true</value>
+        <value name="form_qualified">false</value>
+        <value name="is_global">false</value>
+        <number name="protobufKey" type="Integer">536870910</number>
+        <value name="rec_closed">false</value>
+        <value name="modifiable">true</value>
+        <value name="rec_ref">pub.publish:envelope</value>
+      </record>
+    </array>
+    <value name="rec_closed">false</value>
+    <record name="eventDescription" javaclass="com.wm.util.Values">
+      <value name="brokerEventTypeName">wm::is::bookinfo::notifications::insertNotificationPublishDocument</value>
+      <value name="timeToLive">0</value>
+      <value name="storageType">guaranteed</value>
+      <value name="clientValidation">true</value>
+      <Boolean name="enableProtoBuf">true</Boolean>
+      <byte name="protoBufDescriptor">
+CvgLCglwZHQucHJvdG8i7gEKOGJvb2tpbmZvX25vdGlmaWNhdGlvbnNfaW5zZXJ0Tm90aWZpY2F0aW9uUHVibGlzaERvY3VtZW50EhYKBkJvb2tJRBgBIAEoBVIGQm9va0lEEhQKBVRpdGxlGAIgASgJUgVUaXRsZRIWCgZBdXRob3IYAyABKAlSBkF1dGhvchIkCg1QdWJsaXNoZWRZZWFyGAQgASgFUg1QdWJsaXNoZWRZZWFyEhgKB0dlbnJlSUQYBSABKAVSB0dlbnJlSUQSLAoEX2Vudhj+////ASABKAsyFS5wdWJfcHVibGlzaF9lbnZlbG9wZVIDRW52IoUJChRwdWJfcHVibGlzaF9lbnZlbG9wZRIeCgphY3RpdmF0aW9uGAEgASgJUgphY3RpdmF0aW9uEiAKC2FwcExhc3RTZXFuGAIgASgFUgthcHBMYXN0U2VxbhIgCgthcHBQYXNzd29yZBgDIAEoCVILYXBwUGFzc3dvcmQSGAoHYXBwU2VxbhgEIAEoBVIHYXBwU2VxbhIgCgthcHBVc2VyTmFtZRgFIAEoCVILYXBwVXNlck5hbWUSGgoIcHJpb3JpdHkYBiABKAVSCHByaW9yaXR5EigKD2J1c2luZXNzQ29udGV4dBgHIAEoCVIPYnVzaW5lc3NDb250ZXh0EiIKDGNvbnRyb2xMYWJlbBgIIAMoBVIMY29udHJvbExhYmVsEhoKCGVycm9yc1RvGAkgASgJUghlcnJvcnNUbxIoCg9lcnJvclJlcXVlc3RzVG8YCiABKAlSD2Vycm9yUmVxdWVzdHNUbxIWCgZsb2NhbGUYCyABKAlSBmxvY2FsZRIeCgptYXhSZXN1bHRzGAwgASgFUgptYXhSZXN1bHRzEhgKB3JlcGx5VG8YDSABKAlSB3JlcGx5VG8SGgoIcnVuTGV2ZWwYDiABKAVSCHJ1bkxldmVsEhwKCXNpZ25hdHVyZRgPIAEoDFIJc2lnbmF0dXJlEiQKDXNpZ25hdHVyZVR5cGUYECABKAlSDXNpZ25hdHVyZVR5cGUSIAoLc3RhcnRSZXN1bHQYESABKAVSC3N0YXJ0UmVzdWx0EhAKA3RhZxgSIAEoBVIDdGFnEhgKB3RyYWNrSWQYEyABKAlSB3RyYWNrSWQSJAoNdHJhbnNhY3Rpb25JZBgUIAEoCVINdHJhbnNhY3Rpb25JZBImCg50cmFuc2Zvcm1TdGF0ZRgVIAEoCVIOdHJhbnNmb3JtU3RhdGUSEAoDYWdlGBYgASgFUgNhZ2USMAoTY29ubmVjdGlvbkludGVncml0eRgXIAEoCVITY29ubmVjdGlvbkludGVncml0eRIWCgZkZXN0SWQYGCABKAlSBmRlc3RJZBIgCgtlbnF1ZXVlVGltZRgZIAEoA1ILZW5xdWV1ZVRpbWUSHAoJbG9nQnJva2VyGBogASgJUglsb2dCcm9rZXISGAoHbG9nSG9zdBgbIAEoCVIHbG9nSG9zdBIyChRwdWJEaXN0aW5ndWlzaGVkTmFtZRgcIAEoCVIUcHViRGlzdGluZ3Vpc2hlZE5hbWUSFAoFcHViSWQYHSABKAlSBXB1YklkEh4KCnB1Yk5ldEFkZHIYHiABKAxSCnB1Yk5ldEFkZHISGAoHcHViU2VxbhgfIAEoA1IHcHViU2VxbhIaCghwdWJMYWJlbBggIAMoBVIIcHViTGFiZWwSGgoIcmVjdlRpbWUYISABKANSCHJlY3ZUaW1lEjEKBXJvdXRlGCIgAygLMhsucHViX3B1Ymxpc2hfZW52ZWxvcGVfcm91dGVSBXJvdXRlEhIKBHV1aWQYIyABKAlSBHV1aWQSFgoGc3RhdHVzGCQgASgJUgZzdGF0dXMicgoacHViX3B1Ymxpc2hfZW52ZWxvcGVfcm91dGUSFgoGYnJva2VyGAEgASgJUgZicm9rZXISGgoIcmVjdlRpbWUYAiABKANSCHJlY3ZUaW1lEiAKC2VucXVldWVUaW1lGAMgASgDUgtlbnF1ZXVlVGltZQ==      </byte>
+    </record>
+    <value name="modifiable">true</value>
+    <number name="lastProtobufKey" type="Integer">5</number>
+    <Boolean name="enableProtoBuf">true</Boolean>
+    <byte name="protoBufDescriptor">
+CvgLCglwZHQucHJvdG8i7gEKOGJvb2tpbmZvX25vdGlmaWNhdGlvbnNfaW5zZXJ0Tm90aWZpY2F0aW9uUHVibGlzaERvY3VtZW50EhYKBkJvb2tJRBgBIAEoBVIGQm9va0lEEhQKBVRpdGxlGAIgASgJUgVUaXRsZRIWCgZBdXRob3IYAyABKAlSBkF1dGhvchIkCg1QdWJsaXNoZWRZZWFyGAQgASgFUg1QdWJsaXNoZWRZZWFyEhgKB0dlbnJlSUQYBSABKAVSB0dlbnJlSUQSLAoEX2Vudhj+////ASABKAsyFS5wdWJfcHVibGlzaF9lbnZlbG9wZVIDRW52IoUJChRwdWJfcHVibGlzaF9lbnZlbG9wZRIeCgphY3RpdmF0aW9uGAEgASgJUgphY3RpdmF0aW9uEiAKC2FwcExhc3RTZXFuGAIgASgFUgthcHBMYXN0U2VxbhIgCgthcHBQYXNzd29yZBgDIAEoCVILYXBwUGFzc3dvcmQSGAoHYXBwU2VxbhgEIAEoBVIHYXBwU2VxbhIgCgthcHBVc2VyTmFtZRgFIAEoCVILYXBwVXNlck5hbWUSGgoIcHJpb3JpdHkYBiABKAVSCHByaW9yaXR5EigKD2J1c2luZXNzQ29udGV4dBgHIAEoCVIPYnVzaW5lc3NDb250ZXh0EiIKDGNvbnRyb2xMYWJlbBgIIAMoBVIMY29udHJvbExhYmVsEhoKCGVycm9yc1RvGAkgASgJUghlcnJvcnNUbxIoCg9lcnJvclJlcXVlc3RzVG8YCiABKAlSD2Vycm9yUmVxdWVzdHNUbxIWCgZsb2NhbGUYCyABKAlSBmxvY2FsZRIeCgptYXhSZXN1bHRzGAwgASgFUgptYXhSZXN1bHRzEhgKB3JlcGx5VG8YDSABKAlSB3JlcGx5VG8SGgoIcnVuTGV2ZWwYDiABKAVSCHJ1bkxldmVsEhwKCXNpZ25hdHVyZRgPIAEoDFIJc2lnbmF0dXJlEiQKDXNpZ25hdHVyZVR5cGUYECABKAlSDXNpZ25hdHVyZVR5cGUSIAoLc3RhcnRSZXN1bHQYESABKAVSC3N0YXJ0UmVzdWx0EhAKA3RhZxgSIAEoBVIDdGFnEhgKB3RyYWNrSWQYEyABKAlSB3RyYWNrSWQSJAoNdHJhbnNhY3Rpb25JZBgUIAEoCVINdHJhbnNhY3Rpb25JZBImCg50cmFuc2Zvcm1TdGF0ZRgVIAEoCVIOdHJhbnNmb3JtU3RhdGUSEAoDYWdlGBYgASgFUgNhZ2USMAoTY29ubmVjdGlvbkludGVncml0eRgXIAEoCVITY29ubmVjdGlvbkludGVncml0eRIWCgZkZXN0SWQYGCABKAlSBmRlc3RJZBIgCgtlbnF1ZXVlVGltZRgZIAEoA1ILZW5xdWV1ZVRpbWUSHAoJbG9nQnJva2VyGBogASgJUglsb2dCcm9rZXISGAoHbG9nSG9zdBgbIAEoCVIHbG9nSG9zdBIyChRwdWJEaXN0aW5ndWlzaGVkTmFtZRgcIAEoCVIUcHViRGlzdGluZ3Vpc2hlZE5hbWUSFAoFcHViSWQYHSABKAlSBXB1YklkEh4KCnB1Yk5ldEFkZHIYHiABKAxSCnB1Yk5ldEFkZHISGAoHcHViU2VxbhgfIAEoA1IHcHViU2VxbhIaCghwdWJMYWJlbBggIAMoBVIIcHViTGFiZWwSGgoIcmVjdlRpbWUYISABKANSCHJlY3ZUaW1lEjEKBXJvdXRlGCIgAygLMhsucHViX3B1Ymxpc2hfZW52ZWxvcGVfcm91dGVSBXJvdXRlEhIKBHV1aWQYIyABKAlSBHV1aWQSFgoGc3RhdHVzGCQgASgJUgZzdGF0dXMicgoacHViX3B1Ymxpc2hfZW52ZWxvcGVfcm91dGUSFgoGYnJva2VyGAEgASgJUgZicm9rZXISGgoIcmVjdlRpbWUYAiABKANSCHJlY3ZUaW1lEiAKC2VucXVldWVUaW1lGAMgASgDUgtlbnF1ZXVlVGltZQ==    </byte>
+  </record>
+</Values>

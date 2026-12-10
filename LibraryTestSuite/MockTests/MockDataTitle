@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<IDataXMLCoder version="1.0">
+  <record javaclass="com.wm.util.Values">
+    <record name="selectBookTitleInput" javaclass="com.wm.data.ISMemDataImpl">
+      <value name="Title">Test Book</value>
+    </record>
+    <record name="selectBookTitleOutput" javaclass="com.wm.data.ISMemDataImpl">
+      <array name="results" type="record" depth="1">
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1031</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <null name="PublishedYear"/>
+          <null name="GenreID"/>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1034</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1041</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1044</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1047</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1067</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2016</number>
+          <number name="GenreID" type="java.lang.Integer">5</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1070</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1073</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1083</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1086</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1101</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1104</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1108</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1111</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2050</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2056</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2087</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2090</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2093</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2096</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2099</number>
+          <value name="Title">Test Book</value>
+          <value name="Author">Lucy Gilbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2013</number>
+          <number name="GenreID" type="java.lang.Integer">6</number>
+        </record>
+      </array>
+    </record>
+  </record>
+</IDataXMLCoder>

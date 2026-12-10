@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<IDataXMLCoder version="1.0">
+  <record javaclass="com.wm.data.ISMemDataImpl">
+    <record name="selectBookInput" javaclass="com.wm.data.ISMemDataImpl">
+      <number name="BookID_1" type="java.lang.Integer">1048</number>
+    </record>
+  </record>
+</IDataXMLCoder>

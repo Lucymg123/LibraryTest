@@ -1,0 +1,56 @@
+interface bookinfo.services.publishServices
+service publishDuplicateBookEvent (
+    input {
+        record DuplicateBookEvent (bookinfo.docs:DuplicateBookEvent);
+    }
+)
+properties {
+    favorite: false;
+    deprecated: false;
+    visible: private;
+    reuse: private;
+    stateless: true;
+    cacheResults: false;
+    cacheExpire: 15;
+    prefetch: false;
+    prefetchActivation: 1;
+    pipelineDebug: None;
+    allowedHttpMethods: [TRACE, HEAD, DELETE, POST, GET, OPTIONS, PUT, PATCH];
+    maxRetryAttempts: 0;
+    retryInterval: 0;
+    enableAuditing: never;
+    logOn: Error only;
+    includePipeline: never;
+    circuitBreakerEnabled: false;
+    failureEvent: Exception only;
+    timeoutPeriod: 60;
+    cancelThreadOnTimeout: false;
+    failureThreshold: 5;
+    failurePeriod: 60;
+    circuitOpenAction: Throw exception;
+    circuitResetPeriod: 300;
+    concurrencyEnabled: false;
+    maxConcurrentRequests: 20;
+    validateInput: false;
+    validateOutput: false;
+}
+{
+    MAP {}
+    INVOKE pub.publish:publish {
+        validateInput: false
+        validateOutput: false
+        input {
+            mapSource {
+                record DuplicateBookEvent (bookinfo.docs:DuplicateBookEvent);
+            }
+            mapTarget {
+                String documentTypeName;
+                record document {
+                    allowUnspecifiedFields: true;
+                };
+            }
+            set `documentTypeName` = "bookinfo.docs:DuplicateBookEvent";
+            copy `/DuplicateBookEvent` --> `/document`;
+        }
+    }
+}

@@ -1,0 +1,546 @@
+interface bookinfo.services
+service processNewBook (
+    input {
+        String fileName;
+        record insertBookInput {
+            allowUnspecifiedFields: true;
+        } {
+            record overrideCredentials {
+                allowUnspecifiedFields: true;
+            } {
+                String _dbUser_fsl1;
+                String _dbPassword_fsl2;
+            };
+            String Title;
+            String Author;
+            Integer PublishedYear;
+            Integer GenreID;
+        };
+        recordList failedBooks;
+        String successCount;
+        String errorCount;
+        record FailedBookRecord (bookinfo.docs:FailedBookRecord);
+    }
+    output {
+        Integer successCount;
+        recordList failedBooks;
+        Integer errorCount;
+        record FailedBookRecord (bookinfo.docs:FailedBookRecord);
+    }
+)
+properties {
+    favorite: false;
+    deprecated: false;
+    visible: private;
+    reuse: private;
+    stateless: true;
+    cacheResults: false;
+    cacheExpire: 15;
+    prefetch: false;
+    prefetchActivation: 1;
+    pipelineDebug: None;
+    allowedHttpMethods: [TRACE, HEAD, DELETE, POST, GET, OPTIONS, PUT, PATCH];
+    maxRetryAttempts: 0;
+    retryInterval: 0;
+    enableAuditing: never;
+    logOn: Error only;
+    includePipeline: never;
+    circuitBreakerEnabled: false;
+    failureEvent: Exception only;
+    timeoutPeriod: 60;
+    cancelThreadOnTimeout: false;
+    failureThreshold: 5;
+    failurePeriod: 60;
+    circuitOpenAction: Throw exception;
+    circuitResetPeriod: 300;
+    concurrencyEnabled: false;
+    maxConcurrentRequests: 20;
+    validateInput: false;
+    validateOutput: false;
+}
+{
+    MAP {
+        mapTarget {
+            String filename;
+            String successCount;
+            String errorCount;
+        }
+        set (variable) `filename` = "/opt/webmethods/IntegrationServer/instances/default/packages/Library/work/%fileName%";
+        set `successCount` = "0";
+        set `errorCount` = "0";
+    }
+    INVOKE pub.file:getFile {
+        validateInput: false
+        validateOutput: false
+        input {
+            mapTarget {
+                String loadAs;
+            }
+            set `loadAs` = "bytes";
+            copy `filename` -> `filename`;
+        }
+        output {
+            copy `body`/`bytes` -> `body`/`bytes`;
+        }
+    }
+    INVOKE pub.flatFile:convertToValues {
+        validateInput: false
+        validateOutput: false
+        input {
+            mapTarget {
+                String ffSchema;
+                Object ffData;
+            }
+            set `ffSchema` = "bookinfo.flatFiles:newBookSchema";
+            copy `body`/`bytes` -> `ffData`;
+        }
+        output {
+            copy `ffValues` -> `ffValues`;
+        }
+    }
+    INVOKE pub.flow:tracePipeline {
+        validateInput: false
+        validateOutput: false
+    }
+    LOOP {
+        inputArray: "/ffValues/recordWithNoID"
+        outputArray: "/currentBook"
+        maxThreads: "1"
+        parallelErrorHandling: "reportError"
+        MAP {
+            mapTarget {
+                record insertBookInput {
+                    allowUnspecifiedFields: true;
+                } {
+                    record overrideCredentials {
+                        allowUnspecifiedFields: true;
+                    };
+                    String Title;
+                    String Author;
+                    Integer PublishedYear;
+                    Integer GenreID;
+                };
+                String publishedYear;
+                String genreID;
+            }
+            set (variable) `insertBookInput`/`Title` = "%/ffValues/recordWithNoID/Field1%";
+            set (variable) `insertBookInput`/`Author` = "%/ffValues/recordWithNoID/Field2%";
+            set (variable) `publishedYear` = "%/ffValues/recordWithNoID/Field3%";
+            set (variable) `genreID` = "%/ffValues/recordWithNoID/Field4%";
+        }
+        INVOKE pub.flow:tracePipeline {
+            validateInput: false
+            validateOutput: false
+        }
+        TRY {
+            MAP {
+                copy `Title` -> `insertBookInput`/`Title`;
+                copy `Author` -> `insertBookInput`/`Author`;
+            }
+            INVOKE pub.math:toNumber {
+                comment: "published year to integer"
+                validateInput: false
+                validateOutput: false
+                input {
+                    mapTarget {
+                        String convertAs;
+                        String num;
+                    }
+                    set `convertAs` = "java.lang.Integer";
+                    copy `publishedYear` -> `num`;
+                }
+                output {
+                    mapTarget {
+                        record insertBookInput {
+                            allowUnspecifiedFields: true;
+                        } {
+                            record overrideCredentials {
+                                allowUnspecifiedFields: true;
+                            };
+                            String Title;
+                            String Author;
+                            Integer PublishedYear;
+                            Integer GenreID;
+                        };
+                    }
+                    drop `num`;
+                    drop `convertAs`;
+                    drop `ffSchema`;
+                    drop `loadAs`;
+                    copy `num` -> `insertBookInput`/`PublishedYear`;
+                }
+            }
+            INVOKE pub.math:toNumber {
+                comment: "genreID to integer"
+                validateInput: false
+                validateOutput: false
+                input {
+                    mapTarget {
+                        String convertAs;
+                    }
+                    set `convertAs` = "java.lang.Integer";
+                    drop `isValid`;
+                    copy `genreID` -> `num`;
+                }
+                output {
+                    mapTarget {
+                        record insertBookInput {
+                            allowUnspecifiedFields: true;
+                        } {
+                            record overrideCredentials {
+                                allowUnspecifiedFields: true;
+                            };
+                            String Title;
+                            String Author;
+                            Integer PublishedYear;
+                            Integer GenreID;
+                        };
+                    }
+                    drop `num`;
+                    copy `num` -> `insertBookInput`/`GenreID`;
+                }
+            }
+            BRANCH {
+                comment: "check GenreID exists"
+                evaluateLabels: true
+                SEQUENCE {
+                    label: "%GenreID% > 0 and %GenreID% < 8"
+                    INVOKE bookinfo.services.errorHandling:duplicateCheck {
+                        validateInput: false
+                        validateOutput: false
+                    }
+                    BRANCH {
+                        comment: "check for duplicates"
+                        evaluateLabels: true
+                        SEQUENCE {
+                            label: "%isDuplicate% == false"
+                            MAP {
+                                mapTarget {
+                                    String duplicateWarning;
+                                }
+                                set `duplicateWarning` = "no duplicates detected";
+                            }
+                        }
+                        SEQUENCE {
+                            label: "$default"
+                            MAP {
+                                mapTarget {
+                                    String duplicateWarning;
+                                }
+                                set `duplicateWarning` = "duplicates detected";
+                            }
+                            INVOKE bookinfo.services.publishServices:publishDuplicateBookEvent {
+                                validateInput: false
+                                validateOutput: false
+                                input {
+                                    mapTarget {
+                                        record DuplicateBookEvent (bookinfo.docs:DuplicateBookEvent) {
+                                            String EventMessage;
+                                            String EventType;
+                                            String Author;
+                                            String Title;
+                                            record _env (pub.publish:envelope) {
+                                                required: false;
+                                                allowUnspecifiedFields: true;
+                                            } {
+                                                String activation {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                Integer appLastSeqn {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                String appPassword {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                Integer appSeqn {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                String appUserName {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                Integer priority {
+                                                    required: false;
+                                                };
+                                                String businessContext {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                Short[] controlLabel {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                String errorsTo {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                String errorRequestsTo {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                String locale {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                Integer maxResults {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                String replyTo {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                Integer runLevel {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                Byte[] signature {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                String signatureType {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                Integer startResult {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                Integer tag {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                String trackId {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                String transactionId {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                String transformState {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                Integer age {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                String connectionIntegrity {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                String destId {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                DateTime enqueueTime {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                String logBroker {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                String logHost {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                String pubDistinguishedName {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                String pubId {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                Byte[] pubNetAddr {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                Long pubSeqn {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                Short[] pubLabel {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                DateTime recvTime {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                recordList route {
+                                                    required: false;
+                                                    allowNull: false;
+                                                } {
+                                                    String broker {
+                                                        required: false;
+                                                        allowNull: false;
+                                                    };
+                                                    DateTime recvTime {
+                                                        required: false;
+                                                        allowNull: false;
+                                                    };
+                                                    DateTime enqueueTime {
+                                                        required: false;
+                                                        allowNull: false;
+                                                    };
+                                                };
+                                                String uuid {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                                String status {
+                                                    required: false;
+                                                    allowNull: false;
+                                                };
+                                            };
+                                        };
+                                    }
+                                    copy `insertBookInput`/`Title` -> `DuplicateBookEvent`/`Title`;
+                                    copy `insertBookInput`/`Author` -> `DuplicateBookEvent`/`Author`;
+                                    set `DuplicateBookEvent`/`EventMessage` = "Duplicate books found";
+                                    set `DuplicateBookEvent`/`EventType` = "DuplicateBook";
+                                }
+                            }
+                        }
+                    }
+                    INVOKE bookinfo.adapters:insertBook {
+                        validateInput: false
+                        validateOutput: false
+                    }
+                    INVOKE pub.math:addInts {
+                        comment: "successCount"
+                        validateInput: false
+                        validateOutput: false
+                        input {
+                            mapTarget {
+                                String num2;
+                                String num1;
+                            }
+                            set `num2` = "1";
+                            copy `successCount` -> `num1`;
+                        }
+                        output {
+                            mapTarget {
+                                String successCount;
+                            }
+                            drop `num1`;
+                            drop `num2`;
+                            drop `num`;
+                            copy `value` -> `successCount`;
+                        }
+                    }
+                }
+                SEQUENCE {
+                    label: "$default"
+                    INVOKE pub.flow:throwExceptionForRetry {
+                        validateInput: false
+                        validateOutput: false
+                        input {
+                            mapTarget {
+                                String message;
+                            }
+                            set `message` = "GenreID does not exist";
+                        }
+                    }
+                }
+            }
+            INVOKE pub.flow:tracePipeline {
+                validateInput: false
+                validateOutput: false
+            }
+        } CATCH {
+            INVOKE pub.flow:getLastFailureCaught {
+                validateInput: false
+                validateOutput: false
+                output {
+                    copy `failureMessage` -> `failureMessage`;
+                    copy `failureName` -> `failureName`;
+                    copy `failure` -> `failure`;
+                }
+            }
+            MAP {
+                comment: "maps error doc"
+                copy `insertBookInput`/`Title` -> `FailedBookRecord`/`Title`;
+                copy `insertBookInput`/`Author` -> `FailedBookRecord`/`Author`;
+            }
+            INVOKE pub.list:appendToDocumentList {
+                validateInput: false
+                validateOutput: false
+                input {
+                    mapTarget {
+                        record fromItem {
+                            required: false;
+                            allowUnspecifiedFields: true;
+                        };
+                        recordList toList {
+                            required: false;
+                            allowUnspecifiedFields: true;
+                        };
+                    }
+                    copy `FailedBookRecord`/`FailedBookRecord` -> `fromItem`;
+                    copy `failedBooks` -> `toList`;
+                }
+            }
+            INVOKE pub.math:addInts {
+                comment: "errorCount"
+                validateInput: false
+                validateOutput: false
+                input {
+                    mapTarget {
+                        String num2;
+                        String num1;
+                    }
+                    set `num2` = "1";
+                    copy `errorCount` -> `num1`;
+                }
+                output {
+                    mapTarget {
+                        String errorCount;
+                    }
+                    drop `num1`;
+                    drop `num2`;
+                    copy `value` -> `errorCount`;
+                }
+            }
+            INVOKE pub.flow:tracePipeline {
+                validateInput: false
+                validateOutput: false
+            }
+        }
+    }
+    MAP {
+        comment: "drops clutter"
+        drop `toList`;
+        drop `convertAs`;
+        drop `fromItem`;
+        drop `ffData`;
+        drop `successCount`;
+        drop `value`;
+        drop `failure`;
+        drop `failureMessage`;
+        drop `failureName`;
+        drop `ffValues`;
+        drop `body`;
+        drop `fileName`;
+        drop `message`;
+        drop `PublishedYear`;
+        drop `GenreID`;
+        drop `Author`;
+        drop `Title`;
+        drop `insertBookOutput`;
+        drop `insertBookInput`;
+        drop `isDuplicate`;
+        drop `duplicateWarning`;
+    }
+    INVOKE pub.flow:tracePipeline {
+        validateInput: false
+        validateOutput: false
+    }
+}

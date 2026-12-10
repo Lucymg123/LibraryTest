@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<IDataXMLCoder version="1.0">
+  <record javaclass="com.wm.util.Values">
+    <record name="selectBookInput" javaclass="com.wm.data.ISMemDataImpl">
+      <number name="BookID_1" type="java.lang.Integer">1006</number>
+    </record>
+    <number name="num" type="java.lang.Integer">1006</number>
+    <value name="BookID_1">1006</value>
+    <record name="selectBookOutput" javaclass="com.wm.data.ISMemDataImpl">
+      <array name="results" type="record" depth="1">
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1006</number>
+          <value name="Title">Test Book 1</value>
+          <value name="Author">Tester</value>
+          <number name="PublishedYear" type="java.lang.Integer">1966</number>
+          <number name="GenreID" type="java.lang.Integer">3</number>
+        </record>
+      </array>
+    </record>
+  </record>
+</IDataXMLCoder>

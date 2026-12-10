@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<IDataXMLCoder version="1.0">
+  <record javaclass="com.wm.util.Values">
+    <record name="selectBookTitleInput" javaclass="com.wm.data.ISMemDataImpl">
+      <value name="Title">Best Book</value>
+    </record>
+    <record name="selectBookTitleOutput" javaclass="com.wm.data.ISMemDataImpl">
+      <array name="results" type="record" depth="1">
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1035</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2021</number>
+          <number name="GenreID" type="java.lang.Integer">4</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1045</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1048</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1068</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <null name="PublishedYear"/>
+          <null name="GenreID"/>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1071</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1084</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1087</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1102</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1105</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1109</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">1112</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2051</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2057</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2088</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2091</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2094</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+        <record javaclass="com.wm.data.ISMemDataImpl">
+          <number name="BookID" type="java.lang.Integer">2097</number>
+          <value name="Title">Best Book</value>
+          <value name="Author">Herbert Gerbert</value>
+          <number name="PublishedYear" type="java.lang.Integer">2022</number>
+          <number name="GenreID" type="java.lang.Integer">7</number>
+        </record>
+      </array>
+    </record>
+  </record>
+</IDataXMLCoder>

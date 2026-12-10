@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<IDataXMLCoder version="1.0">
+  <record javaclass="com.wm.util.Values">
+    <record name="addOneBookInput" javaclass="com.wm.data.ISMemDataImpl">
+      <value name="Title">Ultimate Book</value>
+      <value name="Author">Great Guy</value>
+      <value name="PublishedYear">2019</value>
+      <number name="GenreID" type="java.lang.Integer">2</number>
+    </record>
+    <null name="addOneBookOutput"/>
+  </record>
+</IDataXMLCoder>

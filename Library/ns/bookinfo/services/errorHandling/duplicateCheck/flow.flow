@@ -1,0 +1,75 @@
+interface bookinfo.services.errorHandling
+service duplicateCheck (
+    input {
+        record insertBookInput {
+            String Title;
+            String Author;
+            String PublishedYear;
+            String GenreID;
+        };
+        String isDuplicate;
+    }
+    output {
+        String isDuplicate;
+    }
+)
+properties {
+    favorite: false;
+    deprecated: false;
+    visible: private;
+    reuse: private;
+    stateless: true;
+    cacheResults: false;
+    cacheExpire: 15;
+    prefetch: false;
+    prefetchActivation: 1;
+    pipelineDebug: None;
+    allowedHttpMethods: [TRACE, HEAD, DELETE, POST, GET, OPTIONS, PUT, PATCH];
+    maxRetryAttempts: 0;
+    retryInterval: 0;
+    enableAuditing: never;
+    logOn: Error only;
+    includePipeline: never;
+    circuitBreakerEnabled: false;
+    failureEvent: Exception only;
+    timeoutPeriod: 60;
+    cancelThreadOnTimeout: false;
+    failureThreshold: 5;
+    failurePeriod: 60;
+    circuitOpenAction: Throw exception;
+    circuitResetPeriod: 300;
+    concurrencyEnabled: false;
+    maxConcurrentRequests: 20;
+    validateInput: false;
+    validateOutput: false;
+}
+{
+    INVOKE bookinfo.adapters:duplicateCheck {
+        validateInput: false
+        validateOutput: false
+        input {
+            copy `insertBookInput` -> `duplicateCheckInput`;
+        }
+    }
+    BRANCH {
+        evaluateLabels: true
+        SEQUENCE {
+            label: "%duplicateCheckOutput/results[0]/duplicateCount% == 0"
+            MAP {
+                mapTarget {
+                    String isDuplicate;
+                }
+                set `isDuplicate` = "false";
+            }
+        }
+        SEQUENCE {
+            label: "$default"
+            MAP {
+                mapTarget {
+                    String isDuplicate;
+                }
+                set `isDuplicate` = "true";
+            }
+        }
+    }
+}
