@@ -2,7 +2,7 @@
 <Root>
 	<DeploementSet assetCompositeName="Library"
 		deploymentSetName="Set" serverAliasName="LibraryRepository"
-		targetServerName="local" targetServerType="IS">
+		targetServerName="DeployTarget" targetServerType="IS">
 		<Property propertyName="activatePkgOnInstall" propertyValue="true" />
 		<Property propertyName="archivePkgOnInstall" propertyValue="false" />
 		<Property propertyName="compilePackage" propertyValue="true" />
